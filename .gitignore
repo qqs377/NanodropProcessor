@@ -1,0 +1,7 @@
+# Nanodrop exports and generated tables (sample data)
+*.tsv
+*.xlsx
+# R leftovers
+.Rhistory
+.RData
+rsconnect/
